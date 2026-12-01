@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-01T12:12:08.569Z",
+  "annual_source_rows": 61137,
+  "negative_deduct_profit": 12921,
+  "results": [
+    {
+      "filename": "派息稳定与增长.html",
+      "width": 1440,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    },
+    {
+      "filename": "派息稳定与增长.html",
+      "width": 375,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    },
+    {
+      "filename": "连续分红研究-表格版.html",
+      "width": 1440,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    },
+    {
+      "filename": "连续分红研究-表格版.html",
+      "width": 375,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    },
+    {
+      "filename": "连续分红研究-图谱版.html",
+      "width": 1440,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    },
+    {
+      "filename": "连续分红研究-图谱版.html",
+      "width": 375,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    },
+    {
+      "filename": "连续分红研究-阅读版.html",
+      "width": 1440,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    },
+    {
+      "filename": "连续分红研究-阅读版.html",
+      "width": 375,
+      "perspectives": 2,
+      "source_rows": 61137,
+      "status": "passed"
+    }
+  ]
+}

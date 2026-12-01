@@ -1,0 +1,139 @@
+{
+  "source": "outputs",
+  "entry": "index.html",
+  "files": [
+    {
+      "path": "入选候选逐年数据.csv",
+      "source": "入选候选逐年数据.csv",
+      "bytes": 4275652,
+      "sha256": "e2c70f508a1d577992d6abf931187a5122eed57a16678461497a71bcc5b055a4"
+    },
+    {
+      "path": "全部A股筛选底表.csv",
+      "source": "全部A股筛选底表.csv",
+      "bytes": 1135545,
+      "sha256": "fc2240488a73fd46e7a4634ccddd8963c3aec0a7aeea56b94216d7e1a2792f84"
+    },
+    {
+      "path": "完整数据.json",
+      "source": "完整数据.json",
+      "bytes": 48976008,
+      "sha256": "4b77ba1d68b54e325f95783f0661367803b4041f6781ebee2d675d576e83e1a4"
+    },
+    {
+      "path": "开始查看.html",
+      "source": "开始查看.html",
+      "bytes": 560764,
+      "sha256": "a8d8b5882c8947659d946ec165f39500159021ea630df665d9c5f2640130eb04"
+    },
+    {
+      "path": "数据证据与复现程序.zip",
+      "source": "数据证据与复现程序.zip",
+      "bytes": 69176049,
+      "sha256": "dd309a0ee26c9736a51b1c4a253e89890f0a1640c84a059c5711909c2c5c26c1"
+    },
+    {
+      "path": "index.html",
+      "source": "派息稳定与增长.html",
+      "bytes": 49081688,
+      "sha256": "0b8ff8aa2f30dcd166493faf034acbc529dcd315ef3b04449fbbd4e866a9d528"
+    },
+    {
+      "path": "派息稳定与增长汇总.csv",
+      "source": "派息稳定与增长汇总.csv",
+      "bytes": 368833,
+      "sha256": "d96a2b1d052ee0913d7157822504bc32d7cf366ad2915e9db742d55f5e83f565"
+    },
+    {
+      "path": "派息稳定与增长逐年.csv",
+      "source": "派息稳定与增长逐年.csv",
+      "bytes": 2490445,
+      "sha256": "f57ef706dd8a352c513778062576bbca3016ece91740e27e6dbdc1ddd75d0af8"
+    },
+    {
+      "path": "研究说明.md",
+      "source": "研究说明.md",
+      "bytes": 12978,
+      "sha256": "ebfbfae3d2cf29e6c30cbcc3cae4198bb31424fbace41dea3c181dd259a1d7e6"
+    },
+    {
+      "path": "连续分红研究-图谱版.html",
+      "source": "连续分红研究-图谱版.html",
+      "bytes": 49081844,
+      "sha256": "437df38c7865c671b767b514b02cb844ce5fdf74a622af73ea08808995cb10c2"
+    },
+    {
+      "path": "连续分红研究-表格版.html",
+      "source": "连续分红研究-表格版.html",
+      "bytes": 49081844,
+      "sha256": "c5bbd0d693d82283859ec0d3ad884378f106f24814412bad62aac17749f61f44"
+    },
+    {
+      "path": "连续分红研究-阅读版.html",
+      "source": "连续分红研究-阅读版.html",
+      "bytes": 49081848,
+      "sha256": "8306f28449a88b9e368babdc2c748efab7d2df33ced23056a577699e0f1ee5df"
+    },
+    {
+      "path": "采集清单.json",
+      "source": "采集清单.json",
+      "bytes": 3293000,
+      "sha256": "97e792048735593d9436a448f4163b71dcf50554a2d7eb03b671a7b8afb4939f"
+    },
+    {
+      "path": "预览-五粮液数据恢复.png",
+      "source": "预览-五粮液数据恢复.png",
+      "bytes": 205434,
+      "sha256": "a97bab0ef1ffc89722ab6b4f4d7352c447fa17b3918814b277f35770ea2794e9"
+    },
+    {
+      "path": "预览-图谱版.png",
+      "source": "预览-图谱版.png",
+      "bytes": 133406,
+      "sha256": "5b59f0855ad5710110f1058cae278577ec716eb2e3233c784cfdf8f142a08956"
+    },
+    {
+      "path": "预览-市场多选-手机.png",
+      "source": "预览-市场多选-手机.png",
+      "bytes": 55277,
+      "sha256": "ea25a14161e37244438322d395f2df38b54911b9308d1df1ac037cd159573b6d"
+    },
+    {
+      "path": "预览-市场多选.png",
+      "source": "预览-市场多选.png",
+      "bytes": 149598,
+      "sha256": "7f3591d7ea17085c5a369145d2e54d586d7940aba0d29a8f1e18a98dd642f170"
+    },
+    {
+      "path": "预览-派息图表.png",
+      "source": "预览-派息图表.png",
+      "bytes": 69991,
+      "sha256": "19b945e07af894635a93af4c7afb0f975d3c081f8820889cdf8403468db3a255"
+    },
+    {
+      "path": "预览-派息稳定与增长.png",
+      "source": "预览-派息稳定与增长.png",
+      "bytes": 156349,
+      "sha256": "8b930dccd037ad35dc14b5e89aab2e0dc36d0e19581fb352494eb4d11800103f"
+    },
+    {
+      "path": "预览-紧凑导航.png",
+      "source": "预览-紧凑导航.png",
+      "bytes": 136481,
+      "sha256": "78ca17b667587d07c30e67644eaebcad2fb51e34e6f05c955f895410553d1cb4"
+    },
+    {
+      "path": "预览-表格版.png",
+      "source": "预览-表格版.png",
+      "bytes": 150551,
+      "sha256": "5f352b93f7836a7e1a12df7cd2b5e7bcfb51a52e3668ec3a04c710bfba9c608f"
+    },
+    {
+      "path": "预览-阅读版.png",
+      "source": "预览-阅读版.png",
+      "bytes": 132548,
+      "sha256": "023c7412757ad11df5f22ec7f5b69c67248d2c970d7c19266458e1369c30613c"
+    }
+  ],
+  "total_bytes": 327806149
+}

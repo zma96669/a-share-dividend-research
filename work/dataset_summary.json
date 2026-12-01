@@ -1,0 +1,56 @@
+{
+  "universe": 5580,
+  "candidates": 2231,
+  "ready": 2231,
+  "pending": 0,
+  "full20": 158,
+  "full20_ready": 158,
+  "annual_rows": 17507,
+  "price_covered": 2231,
+  "profits_missing": 0,
+  "historical_prices_missing": 0,
+  "crosschecks": {
+    "新浪逐除息日金额一致": 2016,
+    "差异事件公告复核，其他事件跨源一致": 3,
+    "同花顺逐报告期金额一致": 212
+  },
+  "market": {
+    "上海主板": 1700,
+    "上海科创板": 618,
+    "深圳主板": 1494,
+    "深圳创业板": 1411,
+    "北京交易所": 357
+  },
+  "input_rows": {
+    "universe": {
+      "expected": 5932,
+      "actual": 5932,
+      "expected_pages": 60,
+      "actual_pages": 60
+    },
+    "dividends": {
+      "expected": 51087,
+      "actual": 51087,
+      "expected_pages": 103,
+      "actual_pages": 103
+    },
+    "income": {
+      "expected": 84220,
+      "actual": 84220,
+      "expected_pages": 169,
+      "actual_pages": 169
+    }
+  },
+  "price_validation": {
+    "current_matched": 2231,
+    "current_mismatched": 0,
+    "current_skipped": 0,
+    "historical_full20_companies": 158,
+    "historical_years_compared": 3160,
+    "historical_mismatched": 0,
+    "historical_independent_companies": 136,
+    "historical_independent_years": 2720,
+    "current_independent_companies": 1832,
+    "current_monthly_instead_of_quote": 5
+  }
+}

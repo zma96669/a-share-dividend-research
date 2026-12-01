@@ -1,0 +1,181 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "mode": "table",
+      "size": "desktop",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    },
+    {
+      "mode": "table",
+      "size": "mobile",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    },
+    {
+      "mode": "atlas",
+      "size": "desktop",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    },
+    {
+      "mode": "atlas",
+      "size": "mobile",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    },
+    {
+      "mode": "reading",
+      "size": "desktop",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    },
+    {
+      "mode": "reading",
+      "size": "mobile",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    },
+    {
+      "mode": "standalone",
+      "size": "desktop",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    },
+    {
+      "mode": "standalone",
+      "size": "mobile",
+      "passed": true,
+      "combinations": 32,
+      "checks": [
+        "default_all",
+        "empty_is_zero_results",
+        "checkbox_multi_select_union",
+        "visible_selection_summary",
+        "year_scope_search_intersection",
+        "perspective_preserves_selection",
+        "export_exact_filtered_rows",
+        "reset_all",
+        "all_32_subsets",
+        "keyboard_space_arrows_escape_tab",
+        "outside_click_scroll_resize_close",
+        "viewport_bounds",
+        "print_hidden",
+        "offline_no_errors"
+      ]
+    }
+  ]
+}
